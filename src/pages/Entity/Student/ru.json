@@ -1,0 +1,40 @@
+{
+    "breadcrumbs": {
+        "studentAdd": "Добавить",
+        "studentEdit": "Редактировать",
+        "studentList": "Студенты"
+    },
+    "student": {
+        "form": {
+            "emailLabel": "Email",
+            "firstNameLabel": "Имя",
+            "lastNameLabel": "Фамилия",
+            "loginLabel": "Логин",
+            "passwordHashLabel": "Хеш пароля",
+            "statusIdLabel": "Статус"
+        },
+        "list": {
+            "title": "Студенты",
+            "filter": {
+                "createdAt": "Создано",
+                "email": "Email",
+                "firstName": "Имя",
+                "ids": "ID",
+                "lastName": "Фамилия",
+                "login": "Логин",
+                "passwordHash": "Хеш пароля",
+                "quickFilterPlaceholder": "Быстрый поиск",
+                "statusId": "Статус"
+            },
+            "headers": {
+                "actions": "Действия",
+                "email": "Email",
+                "firstName": "Имя",
+                "lastName": "Фамилия",
+                "login": "Логин",
+                "passwordHash": "Хеш пароля",
+                "status": "Статус"
+            }
+        }
+    }
+}

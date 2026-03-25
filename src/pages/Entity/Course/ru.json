@@ -1,0 +1,45 @@
+{
+    "breadcrumbs": {
+        "courseAdd": "Добавить",
+        "courseEdit": "Редактировать",
+        "courseList": "Курсы"
+    },
+    "course": {
+        "form": {
+            "availabilityTypeLabel": "Тип доступности",
+            "availableFromLabel": "Доступен с",
+            "availableToLabel": "Доступен до",
+            "descriptionLabel": "Описание",
+            "statusIdLabel": "Статус",
+            "timeLimitMinutesLabel": "Лимит времени (мин)",
+            "titleLabel": "Название"
+        },
+        "list": {
+            "title": "Курсы",
+            "filter": {
+                "availabilityType": "Тип доступности",
+                "availableFrom": "Доступен с",
+                "availableFromTo": "Доступен с (до)",
+                "availableTo": "Доступен до",
+                "availableToFrom": "Доступен до (от)",
+                "createdAt": "Создано",
+                "description": "Описание",
+                "ids": "ID",
+                "quickFilterPlaceholder": "Быстрый поиск",
+                "statusId": "Статус",
+                "timeLimitMinutes": "Лимит времени (мин)",
+                "title": "Название"
+            },
+            "headers": {
+                "actions": "Действия",
+                "availabilityType": "Тип доступности",
+                "availableFrom": "Доступен с",
+                "availableTo": "Доступен до",
+                "description": "Описание",
+                "status": "Статус",
+                "timeLimitMinutes": "Лимит времени (мин)",
+                "title": "Название"
+            }
+        }
+    }
+}

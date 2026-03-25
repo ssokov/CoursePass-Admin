@@ -1,0 +1,34 @@
+{
+    "breadcrumbs": {
+        "vfsFolderAdd": "Добавить",
+        "vfsFolderEdit": "Редактировать",
+        "vfsFolderList": "Папки"
+    },
+    "vfsFolder": {
+        "form": {
+            "isFavoriteLabel": "Избранное",
+            "parentFolderIdLabel": "Родительская папка",
+            "statusIdLabel": "Статус",
+            "titleLabel": "Название"
+        },
+        "list": {
+            "title": "Папки",
+            "filter": {
+                "createdAt": "Создано",
+                "ids": "ID",
+                "isFavorite": "Избранное",
+                "parentFolderId": "Родительская папка",
+                "quickFilterPlaceholder": "Быстрый поиск",
+                "statusId": "Статус",
+                "title": "Название"
+            },
+            "headers": {
+                "actions": "Действия",
+                "isFavorite": "Избранное",
+                "parentFolder": "Родительская папка",
+                "status": "Статус",
+                "title": "Название"
+            }
+        }
+    }
+}

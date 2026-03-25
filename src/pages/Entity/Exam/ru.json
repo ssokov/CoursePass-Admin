@@ -1,0 +1,45 @@
+{
+    "breadcrumbs": {
+        "examAdd": "Добавить",
+        "examEdit": "Редактировать",
+        "examList": "Экзамены"
+    },
+    "exam": {
+        "form": {
+            "correctAnswersLabel": "Правильных ответов",
+            "courseIdLabel": "Курс",
+            "finalScoreLabel": "Итоговый балл",
+            "finishedAtLabel": "Завершен",
+            "questionIdsLabel": "Вопросы экзамена",
+            "statusLabel": "Статус",
+            "studentIdLabel": "Студент",
+            "totalQuestionsLabel": "Всего вопросов"
+        },
+        "list": {
+            "title": "Экзамены",
+            "filter": {
+                "correctAnswers": "Правильных ответов",
+                "courseId": "Курс",
+                "createdAt": "Создано",
+                "finalScore": "Итоговый балл",
+                "finishedAt": "Завершен",
+                "ids": "ID",
+                "quickFilterPlaceholder": "Быстрый поиск",
+                "status": "Статус",
+                "statusIn": "Статусы",
+                "studentId": "Студент",
+                "totalQuestions": "Всего вопросов"
+            },
+            "headers": {
+                "actions": "Действия",
+                "correctAnswers": "Правильных ответов",
+                "course": "Курс",
+                "finalScore": "Итоговый балл",
+                "finishedAt": "Завершен",
+                "status": "Статус",
+                "student": "Студент",
+                "totalQuestions": "Всего вопросов"
+            }
+        }
+    }
+}

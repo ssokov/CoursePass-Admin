@@ -1,0 +1,34 @@
+{
+    "breadcrumbs": {
+        "questionAdd": "Добавить",
+        "questionEdit": "Редактировать",
+        "questionList": "Вопросы"
+    },
+    "question": {
+        "form": {
+            "courseIdLabel": "Курс",
+            "photoFileIdLabel": "Файл изображения",
+            "questionTextLabel": "Текст вопроса",
+            "questionTypeLabel": "Тип вопроса"
+        },
+        "list": {
+            "title": "Вопросы",
+            "filter": {
+                "courseId": "Курс",
+                "createdAt": "Создано",
+                "ids": "ID",
+                "photoFileId": "Файл изображения",
+                "questionText": "Текст вопроса",
+                "questionType": "Тип вопроса",
+                "quickFilterPlaceholder": "Быстрый поиск"
+            },
+            "headers": {
+                "actions": "Действия",
+                "course": "Курс",
+                "photoFile": "Файл изображения",
+                "questionText": "Текст вопроса",
+                "questionType": "Тип вопроса"
+            }
+        }
+    }
+}

@@ -1,4 +1,4 @@
-# CoursePass Admin
+# CoursePass VT
 
 Админка для управления данными backend-сервиса CoursePass.
 
